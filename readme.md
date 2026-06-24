@@ -1,72 +1,54 @@
-# Pesquisa de Notícias com Google Gemini
+# AI Web Search
 
-Este projeto utiliza a API **Google Gemini** em conjunto com a ferramenta **Google Search** para buscar notícias atualizadas sobre um tópico informado pelo usuário.  
-O código foi desenvolvido em **Python** e estruturado em um **Jupyter Notebook** para facilitar a leitura e análise.
+News search powered by Google Gemini API and real-time Google Search grounding.
 
 ---
 
-## 1. Requisitos
+## Technologies
 
-- Python 3.9 ou superior
-- Conta no [Google AI Studio](https://aistudio.google.com/) para gerar a chave de API do Gemini
+![Python](https://img.shields.io/badge/Python-1F2194?style=for-the-badge&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### Instalação das dependências
+---
+
+## About
+
+Uses the Gemini API with the Google Search tool to fetch up-to-date news about a user-provided topic. The model retrieves real-time results, formats the response in Markdown, and exposes citation metadata. Runs entirely inside a Jupyter Notebook.
+
+---
+
+## Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
-
-## 2. Configuração do ambiente
-
-Crie um arquivo `.env` na raiz do projeto com a seguinte variável:
+Create a `.env` file in the project root:
 
 ```env
-GEMINI_API_KEY="sua_chave_api_aqui"
+GEMINI_API_KEY=your_api_key_here
 ```
 
----
+Get your key at [Google AI Studio](https://aistudio.google.com/).
 
-## 3. Estrutura do projeto
-
-```
-.
-├── notebook.ipynb        # Notebook principal
-├── requirements.txt      # Dependências do projeto
-├── .gitignore            # Arquivos ignorados pelo git
-├── .env                  # Variáveis de ambiente (não versionar)
-└── README.md             # Documentação do projeto
-```
-
----
-
-## 4. Execução
-
-1. Inicie o Jupyter Notebook:
+Run the notebook:
 
 ```bash
 jupyter notebook
 ```
 
-2. Abra o arquivo `notebook.ipynb`.  
-3. Execute as células na ordem.  
-4. Insira o tópico desejado quando solicitado.  
-
-O modelo irá retornar notícias em formato **Markdown** e, sempre que disponível, as **fontes consultadas**.
+Open `notebook.ipynb` and execute the cells in order. Enter the topic when prompted.
 
 ---
 
-## 5. Funcionalidades
+## License
 
-- Integração com a API Gemini.  
-- Uso da ferramenta Google Search para contextualização.  
-- Geração de respostas formatadas em Markdown.  
-- Extração de fontes citadas via `citation_metadata`.  
-- Extração de fontes alternativas via `grounding_metadata`. 
+This project is licensed under the MIT License.
 
 ---
 
-## 6. Licença
+## Contact
 
-Este projeto está sob a licença MIT.  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-78d?style=for-the-badge&logo=linkedin&logoColor=0A0AAF)](https://www.linkedin.com/in/diogo-oike-kanefuku-23639b223/) 
+[![E-mail](https://img.shields.io/badge/-Email-e9a?style=for-the-badge&logo=gmail&logoColor=E94D5F)](mailto:diogooikejapan@gmail.com)
