@@ -1,1 +1,21 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Environments
 .env
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editors
+.vscode/
+.idea/
