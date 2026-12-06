@@ -19,7 +19,7 @@ st.caption(
 with st.sidebar:
     st.header("Configuração")
     api_key = os.getenv("GEMINI_API_KEY") or st.text_input("GEMINI_API_KEY", type="password")
-    model_id = st.selectbox("Modelo", ["gemini-3.6-flash", "gemini-3.5-pro"], index=0)
+    model_id = st.selectbox("Modelo", ["gemini-3.8-flash", "gemini-3.5-pro"], index=0)
     st.caption("Obtenha sua chave em [Google AI Studio](https://aistudio.google.com/).")
 
 query = st.text_area(

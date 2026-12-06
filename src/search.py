@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from google import genai
 from google.genai.types import GenerateContentConfig, GoogleSearch, Tool
 
-DEFAULT_MODEL_ID = "gemini-3.6-flash"
+DEFAULT_MODEL_ID = "gemini-3.8-flash"
 
 
 @dataclass
